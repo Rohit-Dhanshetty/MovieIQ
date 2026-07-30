@@ -194,32 +194,7 @@ streamlit run MoviesIQ.py
 ---
 
 ## 📸 Screenshots
-
-Add screenshots here after deployment.
-
-### 🏠 Home
-
-(Home Screenshot)
-
----
-
-### 📊 EDA
-
-(EDA Screenshot)
-
----
-
-### 📈 Statistical Testing
-
-(Statistical Testing Screenshot)
-
----
-
-### 🤖 Prediction
-
-(Prediction Screenshot)
-
----
+All screenshots are uploaded in screenshot folder 
 
 ### ℹ About
 
