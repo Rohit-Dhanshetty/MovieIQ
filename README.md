@@ -163,7 +163,7 @@ MovieIQ/
 ### Clone Repository
 
 ```bash
-git clone https://github.com/your-username/MovieIQ.git
+git clone https://github.com/Rohit-Dhanshetty/MovieIQ
 ```
 
 ### Go to Project Folder
@@ -190,8 +190,7 @@ streamlit run MoviesIQ.py
 
 **Streamlit App:**
 
-> https://your-streamlit-link.streamlit.app
-
+> https://movieiq-hwgz292i2dimwrnvqcjpsd.streamlit.app
 ---
 
 ## 📸 Screenshots
